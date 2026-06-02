@@ -1,0 +1,173 @@
+// storage.js
+const tests = [
+  {
+    name: "Haemoglobin",
+    placeholder: "Type value",
+    normalRange: "12.0 – 15.0 gms/dl",
+    category: "cbc",
+  },
+  {
+    name: "Total WBC Count",
+    placeholder: "Type value",
+    normalRange: "5,000 – 12,000 cells / cu.mm",
+    category: "cbc",
+  },
+  {
+    name: "Polymorphs",
+    placeholder: "Type value",
+    normalRange: "50 – 70 %",
+    category: "cbc",
+  },
+  {
+    name: "Lymphocytes",
+    placeholder: "Type value",
+    normalRange: "30 – 50 %",
+    category: "cbc",
+  },
+  {
+    name: "Eosinophils",
+    placeholder: "Type value",
+    normalRange: "02 – 06 %",
+    category: "cbc",
+  },
+  {
+    name: "Total RBC Count",
+    placeholder: "Type value",
+    normalRange: "4.5 – 6.0 millions / cu.mm",
+    category: "cbc",
+  },
+  {
+    name: "P.C.V",
+    placeholder: "Type value",
+    normalRange: "36 – 47 %",
+    category: "cbc",
+  },
+  {
+    name: "Platelet Count",
+    placeholder: "Type value",
+    normalRange: "1.4 – 4.0 Lakhs/ cu.mm",
+    category: "cbc",
+  },
+  {
+    name: "MCV",
+    placeholder: "Type value",
+    normalRange: "80 – 96 fl",
+    category: "cbc",
+  },
+  {
+    name: "MCH",
+    placeholder: "Type value",
+    normalRange: "27 – 32 pg",
+    category: "cbc",
+  },
+  {
+    name: "MCHC",
+    placeholder: "Type value",
+    normalRange: "32 – 36 %",
+    category: "cbc",
+  },
+  {
+    name: "RDW - CV",
+    placeholder: "Type value",
+    normalRange: "11.0-16.0%",
+    category: "rdw",
+  },
+  {
+    name: "RDW - SD",
+    placeholder: "Type value",
+    normalRange: "35.0-56.0fl",
+    category: "rdw",
+  },
+  {
+    name: "30 minutes",
+    placeholder: "Type value",
+    normalRange: " ",
+    category: "esr",
+  },
+  {
+    name: "60 minutes",
+    placeholder: "Type value",
+    normalRange: "10 – 20 mm",
+    category: "esr",
+  },
+  {
+    name: "Blood sugar [F]",
+    placeholder: "Type value",
+    normalRange: "70  –  110 mgs / dl",
+    category: "sugf",
+  },
+  {
+    name: "Blood sugar [PP]",
+    placeholder: "Type value",
+    normalRange: "100 – 140 mgs / dl",
+    category: "sugpp",
+  },
+  {
+    name: "Blood sugar [R]",
+    placeholder: "Type value",
+    normalRange: "80  –  120 mgs / dl",
+    category: "sugr",
+  },
+  {
+    name: "Serum Bilirubin(Total)",
+    placeholder: "Type value",
+    normalRange: " 0.1 – 1.2 mg dl",
+    category: "lft",
+  },
+  {
+    name: "Serum Bilirubin (Direct)",
+    placeholder: "Type value",
+    normalRange: "0.0- 0.3 mg / dl",
+    category: "lft",
+  },
+  {
+    name: "Serum Bilirubin (indirect)",
+    placeholder: "Type value",
+    normalRange: " ",
+    category: "lft",
+  },
+  {
+    name: "SGOT",
+    placeholder: "Type value",
+    normalRange: "5 – 40 U/ L",
+    category: "lft",
+  },
+  {
+    name: "SGPT",
+    placeholder: "Type value",
+    normalRange: "5 – 41 U/ L",
+    category: "lft",
+  },
+  {
+    name: "Alkaline Phosphatase",
+    placeholder: "Type value",
+    normalRange: "64 – 306 U / L",
+    category: "lft",
+  },
+  {
+    name: "Serum Total Protein",
+    placeholder: "Type value",
+    normalRange: "6.0 – 8.0 gm / dl",
+    category: "lft",
+  },
+  {
+    name: "Serum Albumin",
+    placeholder: "Type value",
+    normalRange: "3.5 -5.2 gm / dl",
+    category: "lft",
+  },
+  {
+    name: "Serum Globulin",
+    placeholder: "Type value",
+    normalRange: "2.0-3.5 gm/dl",
+    category: "lft",
+  },
+  {
+    name: "A:G RATIO",
+    placeholder: "Type value",
+    normalRange: "1.1 – 2.2",
+    category: "lft",
+  },
+
+  // add more rows as needed
+];

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abu Laboratory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="shortcut icon"
+      href="Capture-removebg-preview.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><b>Abu Digital X-Ray, ECG & Labs</b></a
+        >
+      </div>
+      <div class="but-gro">
+        <!-- <button type="button" class="btn btn-info" style="width: 90px;" id="bold" onclick="bold()">
+          <i class="bi bi-type-bold"></i> Bold
+        </button> -->
+        <button
+          style="width: 50px"
+          class="btn btn-outline-dark"
+          id="boldBtn"
+        >
+          <i class="bi bi-type-bold"></i>
+        </button>
+        <button
+          class="btn btn-primary no-print print-btn"
+          onclick="openBar()"
+          style="width: 150px"
+        >
+          <i class="bi bi-check2-circle"></i> Select Test
+        </button>
+        <button
+          class="btn btn-primary no-print print-btn"
+          onclick="window.print()"
+          style="width: 150px"
+        >
+          <i class="bi bi-printer"></i> Print Report
+        </button>
+      </div>
+    </nav>
+    <div class="card">
+      <div class="card-body">
+        <div style="display: flex; justify-content: space-between">
+          <h5 class="card-title">Select the Test Need</h5>
+          <button type="button" class="btn btn-danger" onclick="closeBar()">
+            <i class="bi bi-x-circle"></i>
+          </button>
+        </div>
+        <div>
+          <div>
+            <input
+              class="form-check-input"
+              type="checkbox"
+              value="CBC"
+              id="cbcCheckbox"
+            />
+            <label class="form-check-label" for="flexCheckDefault"> CBC </label>
+          </div>
+          <div>
+            <input
+              class="form-check-input"
+              type="checkbox"
+              value="RDW-CV & SD"
+              id="rwdCheckbox"
+            />
+            <label class="form-check-label" for="flexCheckDefault">
+              RDW-CV & SD
+            </label>
+          </div>
+          <div>
+            <input
+              class="form-check-input"
+              type="checkbox"
+              value="ESR"
+              id="esrCheckbox"
+            />
+            <label class="form-check-label" for="flexCheckDefault"> ESR </label>
+          </div>
+          <div>
+            <input
+              class="form-check-input"
+              type="checkbox"
+              value="Blood sugar [F]"
+              id="sugfCheckbox"
+            />
+            <label class="form-check-label" for="flexCheckDefault">
+              Blood Sugar [F]
+            </label>
+          </div>
+          <div>
+            <input
+              class="form-check-input"
+              type="checkbox"
+              value="Blood sugar [PP]"
+              id="sugppCheckbox"
+            />
+            <label class="form-check-label" for="flexCheckDefault">
+              Blood Sugar [PP]
+            </label>
+          </div>
+          <div>
+            <input
+              class="form-check-input"
+              type="checkbox"
+              value="Blood sugar [R]"
+              id="sugrCheckbox"
+            />
+            <label class="form-check-label" for="flexCheckDefault">
+              Blood Sugar [R]
+            </label>
+          </div>
+          <div>
+            <input
+              class="form-check-input"
+              type="checkbox"
+              value="LIVER FUNCTION TEST"
+              id="lftcheckbox"
+            />
+            <label class="form-check-label" for="flexCheckDefault"> LFT </label>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container my-5 report">
+      <div class="report-box">
+        <!-- Patient Details -->
+        <table class="table table-bordered table-sm">
+          <thead class="table-light">
+            <tr>
+              <th><label class="form-label">Patient Name</label></th>
+              <th>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="name"
+                  placeholder="Patient Name"
+                  required
+                />
+              </th>
+            </tr>
+          </thead>
+          <thead class="table-light">
+            <tr>
+              <th><label class="form-label">Age / Sex</label></th>
+              <th>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Age / Sex"
+                  required
+                  id="agesex"
+                />
+              </th>
+            </tr>
+          </thead>
+          <thead class="table-light">
+            <tr>
+              <th><label class="form-label">Date</label></th>
+              <th>
+                <input
+                  type="date"
+                  class="form-control"
+                  placeholder="Date"
+                  required
+                  id="date"
+                />
+              </th>
+            </tr>
+          </thead>
+          <thead class="table-light">
+            <tr>
+              <th><label class="form-label">Ref.By</label></th>
+              <th>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Ref-by"
+                  required
+                  id="refdr"
+                />
+              </th>
+            </tr>
+          </thead>
+        </table>
+
+        <!-- CBC Table -->
+        <h4 class="mb-3" id="testHeading">No Test Founded</h4>
+        <table class="table table-bordered table-sm">
+          <thead>
+            <tr>
+              <th>Investigation</th>
+              <th>Result</th>
+              <th id="refran">Ref.Range</th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+            <!-- Rows will be injected here -->
+          </tbody>
+        </table>
+
+        <!-- Load data first -->
+        <script src="storage.js"></script>
+        <!-- Then load script that builds the table -->
+        <!-- Footer -->
+        <div class="sign">
+          <p><strong>LAB INCHARGE</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+body {
+  background-image: radial-gradient(
+    circle at top center,
+    rgba(59, 130, 246, 0.5),
+    transparent 70%
+  );
+  height: 100%;
+}
+* {
+  font-family: "Open Sans", sans-serif;
+}
+.navbar {
+  padding: 10px;
+  background-color: transparent;
+  backdrop-filter: blur(10px);
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  justify-content: space-between;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+.but-gro {
+  display: flex;
+  gap: 15px;
+}
+.card {
+  width: 50%;
+  height: 100%;
+  position: fixed;
+  z-index: 1050;
+  top: 0;
+  padding: 20px;
+  left: -60%;
+  transition: 1s;
+}
+.card div {
+  padding: 10px;
+}
+.report-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.report {
+  margin-top: 100px !important;
+}
+.sign {
+  text-align: end;
+}
+
+@media print {
+  body * {
+    visibility: hidden; /* hide everything */
+  }
+  .report-box,
+  .report-box * {
+    visibility: visible; /* show only the card */
+    font-size: 20px;
+  }
+  .report-box {
+    /* margin-top: 250px; */
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%; /* optional: make it full width on print */
+  }
+  .report-box input {
+    border: none !important;
+  }
+  .sign {
+    margin-top: -20px;
+  }
+  @page {
+    margin-top: 250px;
+  }
+}
